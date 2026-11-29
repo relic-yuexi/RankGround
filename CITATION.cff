@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+title: "RankGround: Efficient High-Resolution GUI Grounding via Lightweight Reranker-Guided Crop Selection"
+message: "If you use RankGround in your research, please cite our ACM Multimedia 2026 paper."
+type: software
+authors:
+  - given-names: Liyang
+    family-names: Fan
+  - given-names: Xinping
+    family-names: Bi
+  - given-names: Yitai
+    family-names: Li
+  - given-names: Shuaimin
+    family-names: Li
+  - given-names: Hui
+    family-names: Li
+  - given-names: Min
+    family-names: Yang
+repository-code: "https://github.com/relic-yuexi/RankGround"
+url: "https://doi.org/10.1145/3767308.3836574"
+license: Apache-2.0
+preferred-citation:
+  type: conference-paper
+  title: "RankGround: Efficient High-Resolution GUI Grounding via Lightweight Reranker-Guided Crop Selection"
+  authors:
+    - given-names: Liyang
+      family-names: Fan
+    - given-names: Xinping
+      family-names: Bi
+    - given-names: Yitai
+      family-names: Li
+    - given-names: Shuaimin
+      family-names: Li
+    - given-names: Hui
+      family-names: Li
+    - given-names: Min
+      family-names: Yang
+  collection-title: "Proceedings of the 34th ACM International Conference on Multimedia"
+  year: 2026
+  start: 1753
+  end: 1762
+  doi: "10.1145/3767308.3836574"
+  url: "https://doi.org/10.1145/3767308.3836574"
